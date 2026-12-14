@@ -1,0 +1,3 @@
+task_communicate:3
+task_measure1:5
+task_measure2:2

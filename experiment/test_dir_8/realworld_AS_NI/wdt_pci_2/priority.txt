@@ -1,0 +1,3 @@
+task_main:0
+isr1:1
+isr2:2

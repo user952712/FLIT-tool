@@ -1,0 +1,4 @@
+task_main:0
+req2_isr:0
+req3_isr:0
+isr1:1

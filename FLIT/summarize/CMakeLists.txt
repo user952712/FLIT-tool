@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.31)
+project(summarize)
+set(CMAKE_CXX_STANDARD 20)
+add_executable(summarize Summarize.cpp)
+target_link_libraries(summarize stdc++fs)

@@ -1,0 +1,6 @@
+writer1:4
+writer2:4
+writer3:1
+closer1:2
+closer2:2
+closer3:4
